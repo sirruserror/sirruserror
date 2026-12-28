@@ -14,3 +14,4 @@ I specialize in:
 - Tooling
 - Hobby projects.
 
+Read about my foundation at www.duckware.online !
