@@ -13,5 +13,6 @@ I specialize in:
 - Esolangs
 - Tooling
 - Hobby projects.
+- Vibecoding pure slop
 
 Read about my foundation at www.duckware.online !
